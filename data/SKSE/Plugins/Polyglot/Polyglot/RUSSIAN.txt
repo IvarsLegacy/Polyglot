@@ -1,0 +1,29 @@
+# Polyglot - Russian texts of the F1 menu. English<TAB>Russian, {0} = a number or name.
+_name	Русский
+_by	subirs (64Saratov)
+Languages	Языки
+Automatic	Автоматически
+English	Английский
+Off	Выкл
+Translations by this framework	Переводы через этот фреймворк
+On: every mod below shows the language picked here, if a translation file for it exists.	Вкл: каждый мод ниже показывает выбранный здесь язык, если для него есть файл перевода.
+Off: every mod works exactly as without this framework (English, or its own translation files).	Выкл: каждый мод работает точно так же, как без этого фреймворка (английский или его собственные файлы перевода).
+A translation a mod brings itself always wins. SkyUI MCM texts ($ keys), plugin (ESP) texts and voice files change only after a restart.	Перевод, который мод приносит сам, всегда главнее. Тексты SkyUI MCM ($-ключи), тексты плагинов (ESP) и файлы озвучки сменяются только после перезапуска.
+Restart required for: {0}	Требуется перезапуск для: {0}
+All mods	Все моды
+Reload files	Перечитать файлы
+Each mod	Каждый мод отдельно
+No mod has registered or brought translation files yet (Data\SKSE\Plugins\Polyglot\<Mod>\).	Пока ни один мод не зарегистрировался и не принёс файлов перевода (Data\SKSE\Plugins\Polyglot\<Mod>\).
+Mod	Мод
+Language	Язык
+Now	Сейчас
+{0} (not running)	{0} (не запущен)
+, {0} texts	, текстов: {0}
+ by {0}	 от {0}
+ - no translation files	 - нет файлов перевода
+# MCM page (1.0.1)
+OK	Готово
+No mod has registered yet.	Пока ни один мод не зарегистрировался.
+One language for every mod. This also sets every row on the right to it.	Один язык для всех модов. Заодно устанавливает на него и все строки справа.
+Reads the translation files again (new or changed files) without leaving the game.	Перечитывает файлы перевода (новые или изменённые), не выходя из игры.
+These parts change only after a restart. Everything else has changed already.	Эти части сменятся только после перезапуска. Всё остальное уже изменилось.

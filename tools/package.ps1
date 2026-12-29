@@ -11,7 +11,7 @@ $dist = "$proj\dist"; $stage = "$dist\stage"
 if (Test-Path $dist) { Remove-Item $dist -Recurse -Force }
 New-Item -ItemType Directory -Force "$stage\SKSE\Plugins\Polyglot\Polyglot", "$stage\Scripts", "$stage\Source\Scripts" | Out-Null
 Copy-Item $dll "$stage\SKSE\Plugins\"
-Copy-Item "$proj\data\SKSE\Plugins\Polyglot\Polyglot\GERMAN.txt" "$stage\SKSE\Plugins\Polyglot\Polyglot\"
+Copy-Item "$proj\data\SKSE\Plugins\Polyglot\Polyglot\*.txt" "$stage\SKSE\Plugins\Polyglot\Polyglot\"  # GERMAN, RUSSIAN
 Copy-Item $pex, $mcmPex "$stage\Scripts\"
 Copy-Item $esp "$stage\"
 Copy-Item "$proj\papyrus\Polyglot.psc", "$proj\papyrus\Polyglot_MCM.psc" "$stage\Source\Scripts\"

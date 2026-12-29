@@ -47,7 +47,7 @@ The guard lowers {his|her} spear.	Die Wache senkt {seinen|ihren} Speer.
 
 Larger real files that work the same way:
 
-- `Polyglot\Polyglot\GERMAN.txt`: Polyglot's own F1 menu. Polyglot registers itself as the mod `Polyglot`, so a translation of its menu is an ordinary translation file too.
+- `Polyglot\Polyglot\GERMAN.txt` (and `RUSSIAN.txt`, by 64Saratov): Polyglot's own F1 menu. Polyglot registers itself as the mod `Polyglot`, so a translation of its menu is an ordinary translation file too.
 - `Polyglot\MCMReplacer\GERMAN.txt`: MCM Replacer, with numbers as `{0}` and `{1}`.
 
 Ship a German file with your mod if you can. It is the easiest way to see a missing or broken text in the game.

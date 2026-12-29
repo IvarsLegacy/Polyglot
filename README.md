@@ -32,3 +32,9 @@ No file, folder, script, message or event name is shared, and Polyglot patches n
 - DTF only fills `$` keys in Scaleform menus.
 
 A mod that uses both decides itself which text it shows. Tested together in one game: both loaded, no conflict (see the changelog).
+
+## Credits
+
+- Russian translation of Polyglot's own menu (`RUSSIAN.txt`): [64Saratov](https://github.com/64Saratov), thank you!
+- German translation of the menu: LencevioX.
+- Russian in the F1 menu needs `EnableCyrillic = true` in `SKSEMenuFramework.ini` (SKSE Menu Framework's own font setting).

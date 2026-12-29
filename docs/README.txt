@@ -1,4 +1,4 @@
-Polyglot - In-Game Translation Framework 1.0.2
+Polyglot - In-Game Translation Framework 1.0.3
 Copyright (C) 2026 LencevioX
 
 Polyglot.dll and the Papyrus script Polyglot are free software: you can redistribute them and/or modify them under
@@ -15,6 +15,9 @@ Polyglot.dll is built with CommonLibSSE-NG (GPL-3.0), https://github.com/alandts
 Complete source code: https://github.com/IvarsLegacy/Polyglot
 The API header PolyglotAPI.h and the example mod in the source are MIT licensed (free to copy into your own mod).
 Translation files made by other people keep their own terms.
+Polyglot's own menu: German by LencevioX, Russian menu translation by 64Saratov.
+Russian in the F1 menu: set EnableCyrillic = true in Data\SKSE\Plugins\SKSEMenuFramework.ini (SKSE Menu Framework's
+own setting), otherwise its font has no Cyrillic letters. The MCM page uses Skyrim's own fonts (a Russian game has them).
 
 Requirements: Skyrim SE 1.5.97 or AE 1.6.x (VR and 1.7: untested betas), SKSE64, Address Library for SKSE Plugins,
 SKSE Menu Framework (for the F1 menu) and/or SkyUI (for the MCM page) - one of them is enough to switch languages.
