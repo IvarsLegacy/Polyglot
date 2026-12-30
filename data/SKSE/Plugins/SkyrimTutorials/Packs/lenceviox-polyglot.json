@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "lenceviox-polyglot",
+  "title": "Polyglot - In-Game Translation Framework",
+  "version": "1.0.0",
+  "requires_plugin": "Polyglot.esp",
+  "documented_mod_version": "1.0.3",
+  "articles": [
+    {
+      "id": "overview",
+      "is_overview": true,
+      "category": "Interface & Menus",
+      "subject": "Polyglot",
+      "title": "What Polyglot does",
+      "text": "Polyglot lets you switch the language of your mods while you play, without restarting and without swapping files by hand. Pick a language once and every supported mod follows it, or give each mod a language of its own.\n\nPolyglot is a framework, not a translation of Skyrim. It only changes mods that support it and bring translation files for it, for example MCM Replacer, Paths of the Elements, Heartbound and Legende. Skyrim itself and other mods stay as they are.\n\nIf a mod brings its own translation, that one always wins. And with the master switch off, every mod behaves exactly as if Polyglot were not installed.",
+      "tags": [
+        "language",
+        "translation",
+        "polyglot"
+      ]
+    },
+    {
+      "id": "where",
+      "category": "Interface & Menus",
+      "subject": "Polyglot",
+      "title": "Where to change the language",
+      "group": "Switching languages",
+      "text": "You have two ways in, and both show the same settings:\n- Press F1 to open SKSE Menu Framework and choose Polyglot > Languages.\n- Or open the pause menu, Mod Configuration, and pick the page \"Polyglot\" (SkyUI's menu, also SkyUI VR).\n\nYou only need one of the two menus installed. SKSE Menu Framework gives you the F1 menu, SkyUI gives you the MCM page.",
+      "tags": [
+        "f1",
+        "mcm",
+        "menu"
+      ]
+    },
+    {
+      "id": "choosing",
+      "category": "Interface & Menus",
+      "subject": "Polyglot",
+      "title": "All mods at once, or each mod on its own",
+      "group": "Switching languages",
+      "text": "\"All mods\" sets one language for every supported mod at once. It also sets each mod's own row to that language.\n\nUnder \"Each mod\" you see every mod that uses Polyglot, with the language it shows now and how many texts its translation has. Change a single row to give that one mod a different language, for example English for one mod and German for everything else.\n\n\"Automatic\" follows the language your game runs in. A mod without a translation file for your choice simply stays in English.",
+      "tags": [
+        "all mods",
+        "automatic",
+        "per mod"
+      ]
+    },
+    {
+      "id": "restart",
+      "category": "Interface & Menus",
+      "subject": "Polyglot",
+      "title": "What changes right away and what needs a restart",
+      "group": "Switching languages",
+      "text": "Most texts switch the moment you pick a language. A few parts are loaded by the game only at start-up: SkyUI menu texts that use $ keys, texts inside a plugin (ESP) and voice files.\n\nAfter a switch, Polyglot shows a notice that names every part that changes only after a restart. Everything else has already changed.",
+      "tags": [
+        "restart",
+        "notice"
+      ]
+    },
+    {
+      "id": "russian",
+      "category": "Interface & Menus",
+      "subject": "Polyglot",
+      "title": "Russian and other letters in the F1 menu",
+      "group": "Good to know",
+      "text": "Polyglot's own menu comes in English, German and Russian (Russian by 64Saratov).\n\nThe F1 menu of SKSE Menu Framework has no Cyrillic letters by default. To see Russian there, open Data\\SKSE\\Plugins\\SKSEMenuFramework.ini and set EnableCyrillic = true. That is a setting of SKSE Menu Framework itself. The MCM page uses Skyrim's own fonts, so a Russian game shows Russian there already.",
+      "tags": [
+        "russian",
+        "cyrillic",
+        "font"
+      ]
+    },
+    {
+      "id": "files",
+      "category": "Interface & Menus",
+      "subject": "Polyglot",
+      "title": "Adding a translation and reloading",
+      "group": "Good to know",
+      "text": "A translation for a mod is a simple text or JSON file in Data\\SKSE\\Plugins\\Polyglot\\<Mod>\\, named after the language, for example GERMAN.txt. Install it like any other mod.\n\nChanged or added a file while the game is running? Use \"Reload files\" in the menu and Polyglot reads them again without leaving the game.\n\nThe master switch \"Translations by this framework\" turns everything off: every mod then works as it would without Polyglot.",
+      "tags": [
+        "translation file",
+        "reload",
+        "master switch"
+      ]
+    },
+    {
+      "id": "help",
+      "category": "Interface & Menus",
+      "subject": "Polyglot",
+      "title": "If something looks wrong",
+      "group": "Good to know",
+      "text": "- A mod does not appear in the list: it has not registered with Polyglot and brought no translation files. Only mods that support Polyglot show up.\n- A mod shows \"(not running)\": its own DLL or script is not loaded right now, so its language cannot change.\n- A mod stays in English: there is no translation file for the language you picked, or the mod's own translation wins.\n- Your settings are kept in Documents\\My Games\\Skyrim Special Edition\\SKSE\\Polyglot\\Settings.ini. The log for bug reports is Polyglot.log in the SKSE folder next to it.",
+      "tags": [
+        "problem",
+        "log",
+        "help"
+      ]
+    }
+  ]
+}

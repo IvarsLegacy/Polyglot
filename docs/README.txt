@@ -21,6 +21,7 @@ own setting), otherwise its font has no Cyrillic letters. The MCM page uses Skyr
 
 Requirements: Skyrim SE 1.5.97 or AE 1.6.x (VR and 1.7: untested betas), SKSE64, Address Library for SKSE Plugins,
 SKSE Menu Framework (for the F1 menu) and/or SkyUI (for the MCM page) - one of them is enough to switch languages.
+Optional: Mod Atlas (Nexus mods/198485) shows an in-game guide to Polyglot.
 
 Polyglot is a framework: it translates only mods that support it and bring translations for it
 (for example MCM Replacer, Paths of the Elements, Heartbound, Legende). It does not translate Skyrim itself or other mods.
