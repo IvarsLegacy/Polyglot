@@ -1,0 +1,31 @@
+# Polyglot - translation template for Polyglot. Copy this file to <LANGUAGE>.txt in the same folder
+# (e.g. SPANISH.txt), UTF-8. Each line: English<TAB>your translation - replace only the text after the tab.
+# Keep {0} {1} ... (numbers/names) and \n (new line). _name = the language as shown in the menu, _by = your name.
+# Check it with: python -I tools/check_translations.py <your file>
+_name	Your language
+_by	Your name
+Languages	Languages
+Automatic	Automatic
+English	English
+Off	Off
+Translations by this framework	Translations by this framework
+On: every mod below shows the language picked here, if a translation file for it exists.	On: every mod below shows the language picked here, if a translation file for it exists.
+Off: every mod works exactly as without this framework (English, or its own translation files).	Off: every mod works exactly as without this framework (English, or its own translation files).
+A translation a mod brings itself always wins. SkyUI MCM texts ($ keys), plugin (ESP) texts and voice files change only after a restart.	A translation a mod brings itself always wins. SkyUI MCM texts ($ keys), plugin (ESP) texts and voice files change only after a restart.
+Restart required for: {0}	Restart required for: {0}
+All mods	All mods
+Reload files	Reload files
+Each mod	Each mod
+No mod has registered or brought translation files yet (Data\SKSE\Plugins\Polyglot\<Mod>\).	No mod has registered or brought translation files yet (Data\SKSE\Plugins\Polyglot\<Mod>\).
+Mod	Mod
+Language	Language
+Now	Now
+{0} (not running)	{0} (not running)
+, {0} texts	, {0} texts
+ by {0}	 by {0}
+ - no translation files	 - no translation files
+OK	OK
+No mod has registered yet.	No mod has registered yet.
+One language for every mod. This also sets every row on the right to it.	One language for every mod. This also sets every row on the right to it.
+Reads the translation files again (new or changed files) without leaving the game.	Reads the translation files again (new or changed files) without leaving the game.
+These parts change only after a restart. Everything else has changed already.	These parts change only after a restart. Everything else has changed already.
